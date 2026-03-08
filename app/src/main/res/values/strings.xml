@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">LinearLayoutProjects</string>
+
+    // Definição das Strings
+    <string name="email">E-mail</string>
+    <string name="password">Senha</string>
+    <string name="login">Login</string>
+    <string name="register">Cadastro</string>
+
+</resources>
