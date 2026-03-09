@@ -4,9 +4,8 @@
     <color name="white">#FFFFFFFF</color>
 
     // Paleta de Cores
-    <color name="cyan_background">#0F9D94</color>
-    <color name="purple_button">#6A4FB3</color>
-    <color name="white_button">#FFFFFFFF</color>
-    <color name="input_background">#E0E0E0</color>
+    <color name="screen_background">#E5DFE7</color>
+    <color name="service_box">#A8B2B2</color>
+    <color name="button_purple">#6A4FB3</color>
 
 </resources>

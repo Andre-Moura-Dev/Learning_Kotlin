@@ -2,9 +2,13 @@
     <string name="app_name">LinearLayoutProjects</string>
 
     // Definição das Strings
-    <string name="email">E-mail</string>
-    <string name="password">Senha</string>
-    <string name="login">Login</string>
-    <string name="register">Cadastro</string>
+    <string name="title">Seguros XPTO</string>
+    <string name="services">Serviços</string>
+    <string name="cars">Automóveis</string>
+    <string name="houses">Imóveis</string>
+    <string name="news">Novidades</string>
+    <string name="discount">Descontos de 5% ao assinar esse mês!</string>
+    <string name="help">Precisa de ajuda?</string>
+    <string name="contact">Entre em contato</string>
 
 </resources>
